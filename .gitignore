@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build files
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+temp/
+*.tmp
+
+
+
+2. Java Project ke liye
+
+# Compiled files
+*.class
+
+# Build folders
+target/
+bin/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
